@@ -1,0 +1,876 @@
+[
+    {
+        "Role": "Access for Custom Analytical Queries",
+        "org_level": "Global",
+        "tcode": "F1572",
+        "fiori_app_name": "CUSTOM ANALYTICAL QUERIES"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "",
+        "fiori_app_name": "SAP BUSINESS ROLE CONTENT REPORT"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "SU53",
+        "fiori_app_name": "EVALUATE AUTHORIZATION CHECK - SU53"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "SMX",
+        "fiori_app_name": "DISPLAY OWN JOBS - SMX \/ SMX CUSTOM APP"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "YUSERINFO",
+        "fiori_app_name": "USER INFORMATION - YUSERINFO"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "SU3",
+        "fiori_app_name": "MAINTAIN USER PROFILE - SU3"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "IB53",
+        "fiori_app_name": "DISPLAY INSTALLED BASE - IB53"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "MM03",
+        "fiori_app_name": "DISPLAY MATERIAL"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "IW73",
+        "fiori_app_name": "DISPLAY SERVICE ORDER - IW73"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "YL2C_GESAP",
+        "fiori_app_name": "GESAP -> S4 REPORT TO SUPPORT QUOTING PROCESS - YL2C_GESAP"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "IE03",
+        "fiori_app_name": "DISPLAY EQUIPMENT (IE03)"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "IH06",
+        "fiori_app_name": "DISPLAY FUNCTIONAL LOCATION"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "IH08",
+        "fiori_app_name": "DISPLAY EQUIPMENT"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "IQ09",
+        "fiori_app_name": "DISPLAY MATERIAL SERIAL NUMBER ( LIST ) - IQ09"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "IW33",
+        "fiori_app_name": "DISPLAY PM ORDER (IW33)"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "",
+        "fiori_app_name": "P&L - PLAN\/ACTUAL"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F1595",
+        "fiori_app_name": "STOCK - MULTIPLE MATERIALS"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F1076",
+        "fiori_app_name": "STOCK - SINGLE MATERIAL"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F1077",
+        "fiori_app_name": "MATERIAL DOCUMENTS OVERVIEW"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "",
+        "fiori_app_name": "SALES QUOTATIONS - FLEXIBLE ANALYSIS"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "",
+        "fiori_app_name": "PROJECTS - PLAN\/ACTUAL"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "",
+        "fiori_app_name": "PROFIT CENTERS - PLAN\/ACTUAL"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "",
+        "fiori_app_name": "COST CENTERS - PLAN\/ACTUAL"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F2828",
+        "fiori_app_name": "MAINTENANCE PLANNING OVERVIEW"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "",
+        "fiori_app_name": "MANAGE PROJECT PROCUREMENT"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F2783",
+        "fiori_app_name": "DELIVERY PERFORMANCE - DELIVERED AS REQUESTED"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F0029A",
+        "fiori_app_name": "SALES ORDER FULFILLMENT - ANALYZE AND RESOLVE ISSUES"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F2941",
+        "fiori_app_name": "SALES PERFORMANCE - PLAN\/ACTUAL"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F3075",
+        "fiori_app_name": "TECHNICAL OBJECT DAMAGES"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F1378",
+        "fiori_app_name": "PURCHASE ORDER VALUE AND SCHEDULING AGREEMENT VALUE - SINCE THE BEGINNING OF LAST YEAR"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F3228",
+        "fiori_app_name": "SALES ACCOUNTING OVERVIEW"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F3331",
+        "fiori_app_name": "ANALYZE COSTS BY WORK CENTER\/OPERATION"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "",
+        "fiori_app_name": "PRODUCT PROFITABILITY WITH PRODUCTION VARIANCES \/ W0182"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F2421",
+        "fiori_app_name": "PURCHASE CONTRACT ITEMS BY ACCOUNT ASSIGNMENT"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F2420",
+        "fiori_app_name": "PURCHASE ORDER ITEMS BY ACCOUNT ASSIGNMENT"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F5308",
+        "fiori_app_name": "SALES ORDER ITEMS - CONFIRMED AS REQUESTED"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "",
+        "fiori_app_name": "COST CENTERS - PLAN\/ACTUAL CRCY TRANS"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "",
+        "fiori_app_name": "INTERNAL ORDERS - PLAN\/ACTUAL CRCY TRANS"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "",
+        "fiori_app_name": "P&L - PLAN\/ACTUAL CRCY TRANS"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "",
+        "fiori_app_name": "PROFIT CENTERS - PLAN\/ACTUAL CRCY TRANS"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F1905",
+        "fiori_app_name": "SALES CONTRACT FULFILLMENT RATES - CURRENTLY VALID"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F2200",
+        "fiori_app_name": "MY SALES OVERVIEW"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F2139",
+        "fiori_app_name": "OVERDUE MATERIALS - STOCK IN TRANSIT"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F5307",
+        "fiori_app_name": "SALES ORDER ITEMS - BACKORDERS"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "",
+        "fiori_app_name": "INTERNAL ORDERS - PLAN\/ACTUAL YTD"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "",
+        "fiori_app_name": "P&L - PLAN\/ACTUAL YTD"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "",
+        "fiori_app_name": "PROFIT CENTERS - PLAN\/ACTUAL YTD"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "",
+        "fiori_app_name": "MATERIAL COMPONENT OVERVIEW"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F2242",
+        "fiori_app_name": "ORDER-TO-CASH PERFORMANCE - OVERVIEW"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "",
+        "fiori_app_name": "WBS ELEMENT OVERVIEW"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "",
+        "fiori_app_name": "PROJECT DEFINITION OVERVIEW"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "",
+        "fiori_app_name": "NETWORK ACTIVITY OVERVIEW"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "",
+        "fiori_app_name": "NETWORK OVERVIEW"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F1975",
+        "fiori_app_name": "MILESTONE OVERVIEW"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "",
+        "fiori_app_name": "MILESTONE OVERVIEW"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F1904",
+        "fiori_app_name": "QUOTATION CONVERSION RATES - VALID\/NOT COMPLETED"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "",
+        "fiori_app_name": "COMMERCIAL PROJECTS - MULTIPROJECT OVERVIEW"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "",
+        "fiori_app_name": "FIND MAINTENANCE ORDER"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F2271",
+        "fiori_app_name": "SALES VOLUME - PROFIT MARGIN"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F2458",
+        "fiori_app_name": "SALES ORDERS - DEMAND FULFILLMENT"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "",
+        "fiori_app_name": "PROJECT COST REPORT - PLAN\/ACTUAL"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F2577",
+        "fiori_app_name": "TRACK SALES ORDERS"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F2891",
+        "fiori_app_name": "COST CENTERS - PLAN\/ACTUAL \/ DEPRECATED"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "",
+        "fiori_app_name": "INTERNAL ORDERS - PLAN\/ACTUAL"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F2005",
+        "fiori_app_name": "ORDER-TO-CASH PERFORMANCE - LAST 28 DAYS"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F2006",
+        "fiori_app_name": "ORDER-TO-CASH PERFORMANCE - TIME SERIES"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "",
+        "fiori_app_name": "CUSTOMERS OVERVIEW"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F2941",
+        "fiori_app_name": "SALES PERFORMANCE - PLAN\/ACTUAL \/ QUANTITY BASED"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "S_P99_41000062",
+        "fiori_app_name": "MATERIALS LIST: PRICES AND INVENTORY - S_P99_41000062"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F1743",
+        "fiori_app_name": "FUTURE PAYABLES - TODAY"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F0701",
+        "fiori_app_name": "DISPLAY SUPPLIER BALANCES"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "FTXA",
+        "fiori_app_name": "DISPLAY TAX CODE - FTXA"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "OV51",
+        "fiori_app_name": "DISPLAY OF CHANGES FOR CUSTOMER - OV51"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "MIR4",
+        "fiori_app_name": "CALL MIRO - CHANGE STATUS"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "S_ALR_87012089",
+        "fiori_app_name": "DISPLAY CHANGES TO SUPPLIERS"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "FK03",
+        "fiori_app_name": "DISPLAY VENDOR (ACCOUNTING) \/ FK03"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "YFIN_DEBIT_NOTE",
+        "fiori_app_name": "DEBIT NOTE FORM - YFIN_DEBIT_NOTE"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "KO03",
+        "fiori_app_name": "DISPLAY INTERNAL ORDER - DISPLAY INTERNAL ORDER \/ KO03"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "KS03",
+        "fiori_app_name": "DISPLAY COST CENTER - DISPLAY COST CENTER \/ KS03"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F2691",
+        "fiori_app_name": "DISPLAY PROCESS FLOW - ACCOUNTS PAYABLE"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F2917",
+        "fiori_app_name": "ACCOUNTS PAYABLE OVERVIEW"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "MK03",
+        "fiori_app_name": "GUI TCODE MK03 - DISPLAY VENDOR (PURCHASING) - GUI TCODE MK03 - DISPLAY VENDOR (PURCHASING) \/ MK03"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "S_ALR_87012079",
+        "fiori_app_name": "TRANSACTION FIGURES: ACCOUNT BALANCE - EXECUTE AP - TRANSACTIONAL FIGURES: BALANCE REPORT \/ S_ALR_87012079"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "S_ALR_87012105",
+        "fiori_app_name": "LIST OF DOWN PAYMENTS OPEN - EXECUTE LIST OF OPEN DOWN PAYMENTS ON KEY DATE \/ S_ALR_87012105"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "S_ALR_87012082",
+        "fiori_app_name": "VENDOR BALANCES IN LOCAL CURRENCY - EXECUTE VENDOR BALANCES IN LOCAL CURRENCY REPORT \/ S_ALR_87012082"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "",
+        "fiori_app_name": "DISPLAY DOCUMENT \/ DISPLAY JOURNAL ENTRIES \/ FB03"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "",
+        "fiori_app_name": "MANAGE SUPPLIER DOWN PAYMENT REQUESTS - EXECUTE LIST OF OPEN DOWN PAYMENTS ON KEY DATE \/ F1688"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "MIR4",
+        "fiori_app_name": "DISPLAY SUPPLIER INVOICE - ADVANCED"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "VA03",
+        "fiori_app_name": "DISPLAY SALES ORDERS - VA03"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "ME2N",
+        "fiori_app_name": "DISPLAY PURCHASING DOCUMENTS BY NUMBER"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "FBL1N",
+        "fiori_app_name": "MANAGE SUPPLIER LINE ITEMS"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "S_ALR_87012078",
+        "fiori_app_name": "ANALYZE DUE DATES - FOR SUPPLIERS"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "S_P99_41000099",
+        "fiori_app_name": "DISPLAY PAYMENT LISTS"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F1688",
+        "fiori_app_name": "MANAGE SUPPLIER DOWN PAYMENT REQUESTS"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "",
+        "fiori_app_name": "MANAGE SUPPLIER DOWN PAYMENT REQUESTS"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F0859",
+        "fiori_app_name": "CREATE SUPPLIER INVOICE"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F1688",
+        "fiori_app_name": "MANAGE SUPPLIER DOWN PAYMENT REQUESTS - EXECUTE LIST OF OPEN DOWN PAYMENTS ON KEY DATE \/ F1688"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F-44",
+        "fiori_app_name": "CLEAR VENDOR - CLEAR VENDOR \/ F-44"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "MIRO",
+        "fiori_app_name": "CREATE SUPPLIER INVOICE - ADVANCED"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F-47",
+        "fiori_app_name": "CREATE SUPPLIER DOWN PAYMENT REQUESTS"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F-48",
+        "fiori_app_name": "POST SUPPLIER DOWN PAYMENTS"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F1861",
+        "fiori_app_name": "DISPLAY SUPPLIER LIST"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "ME53N",
+        "fiori_app_name": "DISPLAY AND MAINTAIN PURCHASE REQUISITION - ADVANCED"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "VF05N",
+        "fiori_app_name": "LIST BILLING DOCUMENTS - VF05N"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "ME1W",
+        "fiori_app_name": "DISPLAY PURCHASING INFO RECORD BY MATERIAL GROUP"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "MIR5",
+        "fiori_app_name": "DISPLAY SUPPLIER INVOICE DOCUMENTS"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "FBV0",
+        "fiori_app_name": "POST PARKED JOURNAL ENTRIES"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "MR51",
+        "fiori_app_name": "ACCOUNTING DOCUMENT LIST FOR MATERIALS"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F0843",
+        "fiori_app_name": "POST GOODS RECEIPT FOR PURCHASING DOCUMENT"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F0593",
+        "fiori_app_name": "MANAGE PAYMENT BLOCKS"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F0712",
+        "fiori_app_name": "MANAGE SUPPLIER LINE ITEMS"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "",
+        "fiori_app_name": "SUPPLIER INVOICE (S\/4HANA) \/ F0346A"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F5403",
+        "fiori_app_name": "CHANGE LOG - INTERNAL ORDERS"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "FCOM_IO_SETTLMT_RULE",
+        "fiori_app_name": "DISPLAY SETTLEMENT RULE"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "YFIN0021",
+        "fiori_app_name": "MASS UPLOAD FOR VENDOR TO VENDOR TRANSFER POSTING - YFIN0021"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F3268",
+        "fiori_app_name": "SCHEDULE IMPORT OF PURCHASING DOCUMENTS"
+    },
+    {
+        "Role": "Accounts Payable - Key User",
+        "org_level": "Global",
+        "tcode": "F3041",
+        "fiori_app_name": "IMPORT SUPPLIER INVOICES"
+    },
+    {
+    "Role":"Purchasing Manager",
+    "org_level":"US5C",
+    "tcode":"F0263",
+    "fiori_app_name":"MONITOR INTERNAL REQUIREMENTS"
+  },
+  {
+    "Role":"Purchasing Manager",
+    "org_level":"US5D",
+    "tcode":"F0263",
+    "fiori_app_name":"MONITOR INTERNAL REQUIREMENTS"
+  },
+  {
+    "Role":"Purchasing Manager",
+    "org_level":"US5E",
+    "tcode":"F0263",
+    "fiori_app_name":"MONITOR INTERNAL REQUIREMENTS"
+  },
+  {
+    "Role":"Purchasing Manager",
+    "org_level":"US5F",
+    "tcode":"F0263",
+    "fiori_app_name":"MONITOR INTERNAL REQUIREMENTS"
+  },
+  {
+    "Role":"Purchasing Manager",
+    "org_level":"US5G",
+    "tcode":"F0263",
+    "fiori_app_name":"MONITOR INTERNAL REQUIREMENTS"
+  },
+  {
+    "Role":"Purchasing Manager",
+    "org_level":"US5H",
+    "tcode":"F0263",
+    "fiori_app_name":"MONITOR INTERNAL REQUIREMENTS"
+  }, {
+    "Role":"Sourcing Manager",
+    "org_level":"Global",
+    "tcode":"F2988",
+    "fiori_app_name":"MONITOR PURCHASING INFO RECORD PRICE HISTORY"
+  },
+  {
+    "Role":"Sourcing Manager",
+    "org_level":"GR01",
+    "tcode":"F2988",
+    "fiori_app_name":"MONITOR PURCHASING INFO RECORD PRICE HISTORY"
+  },
+  {
+    "Role":"Sourcing Manager",
+    "org_level":"GR5A",
+    "tcode":"F2988",
+    "fiori_app_name":"MONITOR PURCHASING INFO RECORD PRICE HISTORY"
+  },
+  {
+    "Role":"Sourcing Manager",
+    "org_level":"HK01",
+    "tcode":"F2988",
+    "fiori_app_name":"MONITOR PURCHASING INFO RECORD PRICE HISTORY"
+  },
+  {
+    "Role":"Sourcing Manager",
+    "org_level":"HK5B",
+    "tcode":"F2988",
+    "fiori_app_name":"MONITOR PURCHASING INFO RECORD PRICE HISTORY"
+  },
+  {
+    "Role":"Sourcing Manager",
+    "org_level":"ID01",
+    "tcode":"F2988",
+    "fiori_app_name":"MONITOR PURCHASING INFO RECORD PRICE HISTORY"
+  },
+  {
+    "Role":"Sourcing Manager",
+    "org_level":"ID5A",
+    "tcode":"F2988",
+    "fiori_app_name":"MONITOR PURCHASING INFO RECORD PRICE HISTORY"
+  },
+  {
+    "Role":"Sourcing Manager",
+    "org_level":"ID5B",
+    "tcode":"F2988",
+    "fiori_app_name":"MONITOR PURCHASING INFO RECORD PRICE HISTORY"
+  },
+  {
+    "Role":"Sourcing Manager",
+    "org_level":"ID5C",
+    "tcode":"F2988",
+    "fiori_app_name":"MONITOR PURCHASING INFO RECORD PRICE HISTORY"
+  },
+  {
+    "Role":"Sourcing Manager",
+    "org_level":"IN01",
+    "tcode":"F2988",
+    "fiori_app_name":"MONITOR PURCHASING INFO RECORD PRICE HISTORY"
+  },
+  {
+    "Role":"Sourcing Manager",
+    "org_level":"IN51",
+    "tcode":"F2988",
+    "fiori_app_name":"MONITOR PURCHASING INFO RECORD PRICE HISTORY"
+  },
+  {
+    "Role":"Sourcing Manager",
+    "org_level":"IN52",
+    "tcode":"F2988",
+    "fiori_app_name":"MONITOR PURCHASING INFO RECORD PRICE HISTORY"
+  },
+  {
+    "Role":"Sourcing Manager",
+    "org_level":"IN53",
+    "tcode":"F2988",
+    "fiori_app_name":"MONITOR PURCHASING INFO RECORD PRICE HISTORY"
+  },
+  {
+    "Role":"Sourcing Manager",
+    "org_level":"IN54",
+    "tcode":"F2988",
+    "fiori_app_name":"MONITOR PURCHASING INFO RECORD PRICE HISTORY"
+  },
+  {
+    "Role":"Sourcing Manager",
+    "org_level":"IN55",
+    "tcode":"F2988",
+    "fiori_app_name":"MONITOR PURCHASING INFO RECORD PRICE HISTORY"
+  },
+  {
+    "Role":"Sourcing Manager",
+    "org_level":"IN56",
+    "tcode":"F2988",
+    "fiori_app_name":"MONITOR PURCHASING INFO RECORD PRICE HISTORY"
+  },
+  {
+    "Role":"Sourcing Manager",
+    "org_level":"IN57",
+    "tcode":"F2988",
+    "fiori_app_name":"MONITOR PURCHASING INFO RECORD PRICE HISTORY"
+  },
+  {
+    "Role":"Sourcing Manager",
+    "org_level":"IN5A",
+    "tcode":"F2988",
+    "fiori_app_name":"MONITOR PURCHASING INFO RECORD PRICE HISTORY"
+  },
+  {
+    "Role":"Sourcing Manager",
+    "org_level":"IN5B",
+    "tcode":"F2988",
+    "fiori_app_name":"MONITOR PURCHASING INFO RECORD PRICE HISTORY"
+  }, {
+    "Role":"WHT Specialist Display",
+    "org_level":"SE5J",
+    "tcode":"CV04N",
+    "fiori_app_name":"FIND DOCUMENT"
+  },
+  {
+    "Role":"WHT Specialist Display",
+    "org_level":"TR01",
+    "tcode":"CV04N",
+    "fiori_app_name":"FIND DOCUMENT"
+  },
+  {
+    "Role":"WHT Specialist Display",
+    "org_level":"US01",
+    "tcode":"CV04N",
+    "fiori_app_name":"FIND DOCUMENT"
+  },
+  {
+    "Role":"WHT Specialist Display",
+    "org_level":"US81",
+    "tcode":"CV04N",
+    "fiori_app_name":"FIND DOCUMENT"
+  }
+]
